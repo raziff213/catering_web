@@ -1,0 +1,911 @@
+:root {
+    --green: #174b3a;
+    --green2: #23664e;
+    --green3: #2f7d62;
+    --gold: #b58938;
+    --cream: #f7f4e9;
+    --ink: #26352e;
+    --bg-main: #fbfaf6;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background: var(--bg-main);
+    color: var(--ink);
+    font-family: Arial, sans-serif;
+}
+
+.nav-cater {
+    background: var(--green);
+    padding: 14px 0;
+}
+
+.navbar-brand {
+    font-size: 1.55rem;
+}
+
+.navbar-brand span {
+    color: #e7d9a8;
+}
+
+.hero {
+    background: linear-gradient(120deg, rgba(18, 65, 49, .94), rgba(35, 102, 78, .84)),
+        url('https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1800&q=85') center/cover;
+    color: white;
+    border-radius: 0 0 32px 32px;
+    padding: 85px 0;
+}
+
+.hero h1 {
+    font-size: clamp(2.2rem, 5vw, 4rem);
+    font-weight: 800;
+    max-width: 720px;
+}
+
+.hero p {
+    max-width: 600px;
+    color: #e9f0e9;
+    font-size: 1.1rem;
+}
+
+.btn-cater,
+.btn-success {
+    background: var(--green) !important;
+    border-color: var(--green) !important;
+    color: #fff !important;
+    border: 0;
+}
+
+.btn-cater:hover,
+.btn-cater:focus,
+.btn-success:hover,
+.btn-success:focus {
+    background: var(--green2) !important;
+    border-color: var(--green2) !important;
+    color: #fff !important;
+}
+
+.link-success,
+.text-success {
+    color: var(--green) !important;
+}
+
+.section-title {
+    color: var(--green);
+    font-weight: 800;
+}
+
+.package-card {
+    border: 0;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 8px 28px #193b2910;
+    height: 100%;
+    background: #fff;
+}
+
+.package-card img {
+    height: 190px;
+    object-fit: cover;
+}
+
+.price {
+    color: var(--green);
+    font-weight: 800;
+    font-size: 1.2rem;
+}
+
+.soft-box {
+    background: var(--cream);
+    border-radius: 20px;
+    padding: 28px;
+}
+
+.footer-cater {
+    background: var(--green);
+    color: #fff;
+}
+
+.form-control,
+.form-select {
+    padding: 11px;
+    border-radius: 10px;
+}
+
+/* Penyelarasan halaman & komponen admin */
+.admin-body,
+.content-wrapper,
+.app-main {
+    background-color: var(--bg-main) !important;
+    color: var(--ink);
+}
+
+.admin-sidebar {
+    background: var(--green);
+    min-height: calc(100vh - 56px);
+    color: white;
+}
+
+.admin-sidebar a {
+    display: block;
+    color: #e8f0eb;
+    text-decoration: none;
+    padding: 11px 16px;
+    border-radius: 8px;
+}
+
+.admin-sidebar a:hover {
+    background: #ffffff20;
+}
+
+.admin-top {
+    background: white;
+    padding: 14px 22px;
+}
+
+.stat-card {
+    border-radius: 16px;
+    border: 0;
+    box-shadow: 0 5px 20px #0000000a;
+}
+
+.small-box.box-cater-1 {
+    background-color: var(--green) !important;
+    color: #fff !important;
+}
+
+.small-box.box-cater-2 {
+    background-color: var(--green2) !important;
+    color: #fff !important;
+}
+
+.small-box.box-cater-3 {
+    background-color: var(--green3) !important;
+    color: #fff !important;
+}
+
+.small-box.box-cater-4 {
+    background-color: var(--gold) !important;
+    color: #fff !important;
+}
+
+
+/* =====================================
+   HALAMAN DASHBOARD ADMIN
+===================================== */    
+
+
+/* =========================================
+   TEMA DASHBOARD ADMIN CATERIN
+========================================= */
+
+/* Background halaman admin */
+body.layout-fixed {
+    background: var(--bg-main) !important;
+    color: var(--ink);
+}
+
+.app-main {
+    background: var(--bg-main) !important;
+}
+
+/* Navbar bagian atas */
+.app-header {
+    background: #ffffff !important;
+    border-bottom: 1px solid #e9e8df;
+    box-shadow: 0 2px 10px rgba(23, 75, 58, 0.04);
+}
+
+.app-header .nav-link {
+    color: var(--green) !important;
+}
+
+.app-header .nav-link:hover {
+    color: var(--green3) !important;
+}
+
+/* Sidebar hijau Caterin */
+.app-sidebar {
+    background: var(--green) !important;
+    color: #ffffff !important;
+    box-shadow: 3px 0 15px rgba(23, 75, 58, 0.12);
+}
+
+.app-sidebar .sidebar-brand {
+    background: var(--green) !important;
+    border-bottom: 1px solid rgba(255,255,255,0.12);
+}
+
+.app-sidebar .brand-link {
+    color: #ffffff !important;
+    font-size: 17px;
+    letter-spacing: 1px;
+}
+
+.app-sidebar .nav-header {
+    color: #d6e4db !important;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.app-sidebar .nav-link {
+    color: #e8f0eb !important;
+    border-radius: 8px;
+    margin: 3px 10px;
+    transition: 0.2s;
+}
+
+.app-sidebar .nav-link:hover {
+    background: rgba(255,255,255,0.12) !important;
+    color: #ffffff !important;
+}
+
+.app-sidebar .nav-link.active {
+    background: #ffffff !important;
+    color: var(--green) !important;
+    font-weight: 700;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+.app-sidebar .nav-link.active .nav-icon {
+    color: var(--green) !important;
+}
+
+/* Judul halaman */
+.app-content-header {
+    padding-top: 24px;
+    padding-bottom: 12px;
+}
+
+.app-content-header h3 {
+    color: var(--green);
+    font-weight: 800;
+}
+
+.app-content-header p {
+    color: #7b8980 !important;
+}
+
+/* Kartu statistik */
+.small-box {
+    border-radius: 14px;
+    overflow: hidden;
+    border: none;
+    box-shadow: 0 5px 18px rgba(23, 75, 58, 0.08);
+    transition: 0.25s ease;
+}
+
+.small-box:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(23, 75, 58, 0.14);
+}
+
+/* Warna kartu mengikuti tema Caterin */
+.small-box.text-bg-primary {
+    background: var(--green) !important;
+    color: #ffffff !important;
+}
+
+.small-box.text-bg-success {
+    background: var(--green2) !important;
+    color: #ffffff !important;
+}
+
+.small-box.text-bg-warning {
+    background: #e4c77d !important;
+    color: #26352e !important;
+}
+
+.small-box.text-bg-danger {
+    background: var(--green3) !important;
+    color: #ffffff !important;
+}
+
+.small-box .inner h3 {
+    font-weight: 800;
+}
+
+.small-box .inner p {
+    font-size: 14px;
+}
+
+.small-box .small-box-icon {
+    color: rgba(255,255,255,0.22) !important;
+    font-size: 65px;
+}
+
+.small-box.text-bg-warning .small-box-icon {
+    color: rgba(38,53,46,0.18) !important;
+}
+
+.small-box .small-box-footer {
+    background: rgba(0,0,0,0.08) !important;
+    text-decoration: none;
+    padding: 9px;
+}
+
+.small-box .small-box-footer:hover {
+    background: rgba(0,0,0,0.16) !important;
+}
+
+/* Card tabel */
+.app-main .card {
+    border: none;
+    border-radius: 14px;
+    overflow: hidden;
+    background: #ffffff;
+    box-shadow: 0 5px 20px rgba(23, 75, 58, 0.07);
+}
+
+.app-main .card-header {
+    background: #ffffff;
+    border-bottom: 1px solid #edf0e9;
+    padding: 16px 20px;
+}
+
+.app-main .card-title {
+    color: var(--green);
+    font-weight: 700;
+}
+
+.app-main .card-body {
+    background: #ffffff;
+}
+
+/* Tabel */
+.app-main .table {
+    vertical-align: middle;
+}
+
+.app-main .table thead th {
+    background: var(--cream);
+    color: var(--green);
+    font-size: 13px;
+    font-weight: 700;
+    padding: 14px;
+    border-bottom: 1px solid #e8e6db;
+    white-space: nowrap;
+}
+
+.app-main .table tbody td {
+    padding: 13px 14px;
+    font-size: 14px;
+    color: var(--ink);
+}
+
+.app-main .table tbody tr:hover {
+    background: #f7faf6;
+}
+
+/* Tombol admin */
+.app-main .btn-success {
+    background: var(--green) !important;
+    border-color: var(--green) !important;
+    border-radius: 8px;
+}
+
+.app-main .btn-success:hover {
+    background: var(--green2) !important;
+    border-color: var(--green2) !important;
+}
+
+/* Footer */
+.app-footer {
+    background: #ffffff;
+    color: #738078;
+    border-top: 1px solid #e9e8df;
+    font-size: 13px;
+}
+
+/* Tampilan HP */
+@media (max-width: 767px) {
+    .app-content-header {
+        padding-top: 18px;
+    }
+
+    .small-box {
+        margin-bottom: 12px;
+    }
+
+    .app-main .table {
+        min-width: 650px;
+    }
+}
+
+
+
+/* =====================================
+   HALAMAN LOGIN CATERIN
+===================================== */
+
+.login-page {
+    min-height: 100vh;
+    background: #f7f4e9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+    font-family: Arial, sans-serif;
+}
+
+.login-wrapper {
+    width: 430px;
+    max-width: 100%;
+    position: relative;
+    padding: 5px;
+    border-radius: 25px;
+    animation: loginAppear 0.8s ease;
+}
+
+/* Cahaya yang mengelilingi kotak */
+
+
+/* =====================================
+   CAHAYA ANIMASI LOGIN
+===================================== */
+
+.orbit-light {
+    position: absolute;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    offset-path: rect(0% 100% 100% 0% round 25px);
+    offset-rotate: auto;
+    z-index: 3;
+    pointer-events: none;
+    isolation: isolate;
+}
+
+/* Ekor cahaya */
+
+.orbit-light::before {
+    content: "";
+    position: absolute;
+    width: 48px;
+    height: 9px;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    border-radius: 50%;
+    z-index: -1;
+}
+
+/* Efek kilau di sekitar cahaya */
+
+.orbit-light::after {
+    content: "";
+    position: absolute;
+    width: 32px;
+    height: 32px;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    border-radius: 50%;
+    z-index: -2;
+    animation: lightPulse 1.5s ease-in-out infinite;
+}
+
+/* Cahaya hijau */
+
+.light-green {
+    background: #18e6a0;
+    box-shadow:
+        0 0 7px #18e6a0,
+        0 0 16px #18e6a0,
+        0 0 30px #18e6a0,
+        0 0 45px rgba(24, 230, 160, 0.7);
+
+    animation: chaseLight 6s linear infinite;
+}
+
+.light-green::before {
+    background: linear-gradient(
+        to left,
+        rgba(24, 230, 160, 0.9),
+        rgba(24, 230, 160, 0.4),
+        transparent
+    );
+    box-shadow: 0 0 12px rgba(24, 230, 160, 0.5);
+}
+
+.light-green::after {
+    background: radial-gradient(
+        circle,
+        rgba(24, 230, 160, 0.45),
+        rgba(24, 230, 160, 0.15) 45%,
+        transparent 75%
+    );
+}
+
+/* Cahaya emas */
+
+.light-gold {
+    background: #ffd45c;
+    box-shadow:
+        0 0 7px #ffd45c,
+        0 0 16px #ffd45c,
+        0 0 30px #ffd45c,
+        0 0 45px rgba(255, 212, 92, 0.7);
+
+    animation: chaseLight 6s linear infinite;
+    animation-delay: -3s;
+}
+
+.light-gold::before {
+    background: linear-gradient(
+        to left,
+        rgba(255, 212, 92, 0.9),
+        rgba(255, 212, 92, 0.4),
+        transparent
+    );
+    box-shadow: 0 0 12px rgba(255, 212, 92, 0.5);
+}
+
+.light-gold::after {
+    background: radial-gradient(
+        circle,
+        rgba(255, 212, 92, 0.45),
+        rgba(255, 212, 92, 0.15) 45%,
+        transparent 75%
+    );
+}
+
+/* Gerakan cahaya mengelilingi kotak */
+
+@keyframes chaseLight {
+    from {
+        offset-distance: 0%;
+    }
+
+    to {
+        offset-distance: 100%;
+    }
+}
+
+/* Efek cahaya berdenyut */
+
+@keyframes lightPulse {
+    0%, 100% {
+        opacity: 0.55;
+        transform: translate(-50%, -50%) scale(0.8);
+    }
+
+    50% {
+        opacity: 1;
+        transform: translate(-50%, -50%) scale(1.2);
+    }
+}
+
+/* Kotak utama login */
+
+.login-card {
+    position: relative;
+    z-index: 1;
+    background: #ffffff;
+    border-radius: 22px;
+    padding: 35px 32px;
+    box-shadow: 0 15px 45px rgba(23, 75, 58, 0.12);
+}
+
+/* Logo */
+
+.login-brand {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.login-brand h3 {
+    color: #174b3a;
+    font-weight: 800;
+    margin: 10px 0 3px;
+}
+
+.login-brand h3 span {
+    color: #d9ad45;
+}
+
+.login-brand p {
+    color: #89928d;
+    font-size: 13px;
+    margin: 0;
+}
+
+.login-icon {
+    width: 58px;
+    height: 58px;
+    background: #174b3a;
+    color: #ffffff;
+    border-radius: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: auto;
+    font-size: 27px;
+    animation: iconFloat 3s ease-in-out infinite;
+}
+
+@keyframes iconFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-5px);
+    }
+}
+
+/* Judul */
+
+.login-heading {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.login-heading h4 {
+    color: #26352e;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.login-heading p {
+    color: #89928d;
+    font-size: 14px;
+    margin: 0;
+}
+
+/* Input */
+
+.login-card .form-label {
+    color: #34483e;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.login-input .input-group-text {
+    background: #f7f8f5;
+    border-color: #e4e9e4;
+    color: #668274;
+}
+
+.login-input .form-control {
+    background: #f7f8f5;
+    border-color: #e4e9e4;
+    padding: 11px;
+    font-size: 14px;
+    box-shadow: none;
+}
+
+.login-input .form-control:focus {
+    border-color: #23664e;
+    background: #ffffff;
+}
+
+.toggle-password {
+    background: #f7f8f5;
+    border-color: #e4e9e4;
+    color: #668274;
+}
+
+/* Tombol masuk */
+
+.btn-login {
+    background: #174b3a;
+    color: #ffffff;
+    border: none;
+    border-radius: 10px;
+    padding: 12px;
+    font-weight: 600;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+.btn-login:hover {
+    background: #23664e;
+    color: #ffffff;
+    transform: translateY(-2px);
+    box-shadow: 0 7px 18px rgba(23, 75, 58, 0.2);
+}
+
+/* Link daftar */
+
+.login-info {
+    text-align: center;
+    color: #89928d;
+    font-size: 13px;
+    margin-top: 22px;
+}
+
+.login-info a {
+    color: #23664e;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.login-info a:hover {
+    text-decoration: underline;
+}
+
+/* Kembali ke beranda */
+
+.login-footer {
+    text-align: center;
+    margin-top: 20px;
+    padding-top: 17px;
+    border-top: 1px solid #edf0ec;
+}
+
+.login-footer a {
+    color: #718078;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.login-footer a:hover {
+    color: #174b3a;
+}
+
+/* Animasi muncul */
+
+@keyframes loginAppear {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Tampilan HP */
+
+@media (max-width: 480px) {
+    .login-page {
+        padding: 15px;
+    }
+
+    .login-card {
+        padding: 28px 22px;
+    }
+}
+
+/* Mengurangi animasi jika pengguna memilih reduce motion */
+
+@media (prefers-reduced-motion: reduce) {
+    .login-wrapper,
+    .login-icon,
+    .orbit-light {
+        animation: none;
+    }
+}
+
+
+/* efek background yang baru */
+
+
+
+
+/* BACKGROUND AURORA CATERIN */
+
+.login-page {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+    background:
+        radial-gradient(ellipse at 15% 20%, rgba(24, 201, 139, 0.18), transparent 40%),
+        radial-gradient(ellipse at 85% 75%, rgba(217, 173, 69, 0.17), transparent 40%),
+        #f7f4e9;
+}
+
+.login-page::before,
+.login-page::after {
+    content: "";
+    position: fixed;
+    width: 380px;
+    height: 380px;
+    border-radius: 50%;
+    filter: blur(85px);
+    opacity: 0.45;
+    z-index: -1;
+    pointer-events: none;
+}
+
+.login-page::before {
+    background: rgba(24, 201, 139, 0.35);
+    top: -150px;
+    left: -120px;
+    animation: auroraGreen 9s ease-in-out infinite alternate;
+}
+
+.login-page::after {
+    background: rgba(217, 173, 69, 0.3);
+    bottom: -160px;
+    right: -120px;
+    animation: auroraGold 10s ease-in-out infinite alternate;
+}
+
+@keyframes auroraGreen {
+    from {
+        transform: translate(0, 0) scale(0.9);
+    }
+    to {
+        transform: translate(100px, 120px) scale(1.2);
+    }
+}
+
+@keyframes auroraGold {
+    from {
+        transform: translate(0, 0) scale(1);
+    }
+    to {
+        transform: translate(-100px, -100px) scale(1.2);
+    }
+}
+
+
+/* bagian yang kedua nyaa */
+
+
+
+
+/* GLOW KOTAK LOGIN */
+
+.login-card {
+    animation: cardGlow 4s ease-in-out infinite;
+}
+
+@keyframes cardGlow {
+    0%, 100% {
+        box-shadow: 0 15px 45px rgba(23, 75, 58, 0.12);
+    }
+    50% {
+        box-shadow:
+            0 15px 45px rgba(23, 75, 58, 0.16),
+            0 0 25px rgba(24, 201, 139, 0.16),
+            0 0 45px rgba(217, 173, 69, 0.10);
+    }
+}
+
+
+
+/* bagian yang ketiga nyaa */
+
+
+
+
+/* EFEK KILAU TOMBOL LOGIN */
+
+.btn-login {
+    position: relative;
+    overflow: hidden;
+}
+
+.btn-login::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 60%;
+    height: 100%;
+    background: linear-gradient(
+        110deg,
+        transparent,
+        rgba(255, 255, 255, 0.35),
+        transparent
+    );
+    transform: skewX(-20deg);
+}
+
+.btn-login:hover::before {
+    animation: buttonShine 0.8s ease;
+}
+
+@keyframes buttonShine {
+    to {
+        left: 150%;
+    }
+}
